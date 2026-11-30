@@ -4,7 +4,7 @@
       "side": "below",
       "armed": true,
       "last_alert_ts": 1793893516.224842,
-      "last_dist_pct": -17.8958,
+      "last_dist_pct": -18.7259,
       "range_candle": 1793836800000,
       "source": "Binance"
     },
@@ -12,7 +12,7 @@
       "side": "below",
       "armed": true,
       "last_alert_ts": 1793893516.224842,
-      "last_dist_pct": -19.0657,
+      "last_dist_pct": -19.8885,
       "range_candle": 1793836800000,
       "source": "Binance"
     },
@@ -20,7 +20,7 @@
       "side": "below",
       "armed": true,
       "last_alert_ts": 1793915706.3197463,
-      "last_dist_pct": -21.9613,
+      "last_dist_pct": -22.7575,
       "range_candle": 1793836800000,
       "source": "Binance"
     },
@@ -28,7 +28,7 @@
       "side": "below",
       "armed": true,
       "last_alert_ts": 1795471965.5994847,
-      "last_dist_pct": -6.5065,
+      "last_dist_pct": -7.4576,
       "range_candle": 1795392000000,
       "source": "Binance"
     },
@@ -36,7 +36,7 @@
       "side": "above",
       "armed": true,
       "last_alert_ts": 1795265809.4798975,
-      "last_dist_pct": 8.3459,
+      "last_dist_pct": 7.2424,
       "range_candle": 1794787200000,
       "source": "Binance"
     }
