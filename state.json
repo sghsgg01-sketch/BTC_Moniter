@@ -4,7 +4,7 @@
       "side": "below",
       "armed": true,
       "last_alert_ts": 1793893516.224842,
-      "last_dist_pct": -17.6268,
+      "last_dist_pct": -27.6403,
       "range_candle": 1793836800000,
       "source": "Binance"
     },
@@ -12,7 +12,7 @@
       "side": "below",
       "armed": true,
       "last_alert_ts": 1793893516.224842,
-      "last_dist_pct": -18.9756,
+      "last_dist_pct": -28.9533,
       "range_candle": 1793836800000,
       "source": "Binance"
     },
@@ -20,7 +20,7 @@
       "side": "below",
       "armed": true,
       "last_alert_ts": 1793915706.3197463,
-      "last_dist_pct": -21.9776,
+      "last_dist_pct": -31.6637,
       "range_candle": 1793836800000,
       "source": "Binance"
     },
@@ -28,16 +28,16 @@
       "side": "below",
       "armed": true,
       "last_alert_ts": 1795471965.5994847,
-      "last_dist_pct": -6.7618,
+      "last_dist_pct": -18.4132,
       "range_candle": 1795392000000,
       "source": "Binance"
     },
     "BTCUSDT_weekly_ema350": {
-      "side": "above",
-      "armed": true,
-      "last_alert_ts": 1795265809.4798975,
-      "last_dist_pct": 8.0497,
-      "range_candle": 1794787200000,
+      "side": "below",
+      "armed": false,
+      "last_alert_ts": 1796323469.796836,
+      "last_dist_pct": -5.4677,
+      "range_candle": 1795996800000,
       "source": "Binance"
     }
   },
